@@ -4,8 +4,8 @@
       "number": "01",
       "variant": "lead",
       "kicker": "Race Recap",
-      "headline": "Max Verstappen takes Las Vegas Grand Prix as title battle tightens",
-      "body": "Max Verstappen won at Las Vegas Strip Street Circuit. Current championship leader is Andrea Kimi Antonelli with 402 points, 98 clear of Max Verstappen."
+      "headline": "Andrea Kimi Antonelli takes Qatar Grand Prix as title battle tightens",
+      "body": "Andrea Kimi Antonelli won at Lusail International Circuit. Current championship leader is Andrea Kimi Antonelli with 427 points, 111 clear of Max Verstappen."
     },
     {
       "number": "02",
@@ -32,7 +32,7 @@
   "stats": [
     {
       "label": "Championship Lead",
-      "valuePrefix": "+98",
+      "valuePrefix": "+111",
       "valueEm": "",
       "valueSuffix": " pts",
       "sub": "Andrea Kimi Antonelli over Max Verstappen"
@@ -42,61 +42,61 @@
       "valuePrefix": "Andrea Kimi Antonelli",
       "valueEm": "",
       "valueSuffix": "",
-      "sub": "402 points after Las Vegas Grand Prix"
+      "sub": "427 points after Qatar Grand Prix"
     },
     {
       "label": "Constructors Lead",
       "valuePrefix": "Mercedes",
       "valueEm": "",
       "valueSuffix": "",
-      "sub": "666 points"
+      "sub": "709 points"
     },
     {
       "label": "Next Race",
-      "valuePrefix": "Qatar Grand Prix",
+      "valuePrefix": "Abu Dhabi Grand Prix",
       "valueEm": "",
       "valueSuffix": "",
-      "sub": "2026-11-29"
+      "sub": "2026-12-06"
     }
   ],
   "ticker": [
     {
       "sym": "LEADER",
       "val": "ANDREA KIMI ANTONELLI",
-      "pts": "402 PTS"
+      "pts": "427 PTS"
     },
     {
       "sym": "P2",
       "val": "MAX VERSTAPPEN",
-      "pts": "304 PTS"
+      "pts": "316 PTS"
     },
     {
       "sym": "CON",
       "val": "MERCEDES",
-      "pts": "666 PTS"
+      "pts": "709 PTS"
     },
     {
       "sym": "LAST WIN",
-      "val": "MAX VERSTAPPEN",
-      "pts": "LAS VEGAS GRAND PRIX"
+      "val": "ANDREA KIMI ANTONELLI",
+      "pts": "QATAR GRAND PRIX"
     },
     {
       "sym": "NEXT",
-      "val": "QATAR GRAND PRIX",
-      "pts": "2026-11-29"
+      "val": "ABU DHABI GRAND PRIX",
+      "pts": "2026-12-06"
     }
   ],
   "meta": {
-    "lastUpdatedUtc": "2026-11-29T09:56:16Z",
+    "lastUpdatedUtc": "2026-11-29T18:35:36Z",
     "source": "jolpica"
   },
   "nextRace": {
-    "name": "Qatar Grand Prix",
-    "date": "2026-11-29",
-    "timeUtc": "16:00:00Z",
-    "circuit": "Lusail International Circuit",
-    "country": "Qatar",
-    "round": "22"
+    "name": "Abu Dhabi Grand Prix",
+    "date": "2026-12-06",
+    "timeUtc": "13:00:00Z",
+    "circuit": "Yas Marina Circuit",
+    "country": "UAE",
+    "round": "23"
   },
   "drivers": [
     {
@@ -105,7 +105,7 @@
       "code": "ANT",
       "constructor": "Mercedes",
       "nationality": "ITA",
-      "points": 402,
+      "points": 427,
       "gapToLeader": 0
     },
     {
@@ -114,26 +114,26 @@
       "code": "VER",
       "constructor": "Red Bull",
       "nationality": "DUT",
-      "points": 304,
-      "gapToLeader": 98
+      "points": 316,
+      "gapToLeader": 111
     },
     {
       "position": "3",
-      "name": "Lewis Hamilton",
-      "code": "HAM",
-      "constructor": "Ferrari",
-      "nationality": "BRI",
-      "points": 267,
-      "gapToLeader": 135
-    },
-    {
-      "position": "4",
       "name": "George Russell",
       "code": "RUS",
       "constructor": "Mercedes",
       "nationality": "BRI",
-      "points": 264,
-      "gapToLeader": 138
+      "points": 282,
+      "gapToLeader": 145
+    },
+    {
+      "position": "4",
+      "name": "Lewis Hamilton",
+      "code": "HAM",
+      "constructor": "Ferrari",
+      "nationality": "BRI",
+      "points": 275,
+      "gapToLeader": 152
     },
     {
       "position": "5",
@@ -141,8 +141,8 @@
       "code": "NOR",
       "constructor": "McLaren",
       "nationality": "BRI",
-      "points": 264,
-      "gapToLeader": 138
+      "points": 274,
+      "gapToLeader": 153
     },
     {
       "position": "6",
@@ -150,8 +150,8 @@
       "code": "LEC",
       "constructor": "Ferrari",
       "nationality": "MON",
-      "points": 250,
-      "gapToLeader": 152
+      "points": 256,
+      "gapToLeader": 171
     },
     {
       "position": "7",
@@ -159,8 +159,8 @@
       "code": "PIA",
       "constructor": "McLaren",
       "nationality": "AUS",
-      "points": 167,
-      "gapToLeader": 235
+      "points": 182,
+      "gapToLeader": 245
     },
     {
       "position": "8",
@@ -168,8 +168,8 @@
       "code": "HAD",
       "constructor": "Red Bull",
       "nationality": "FRE",
-      "points": 122,
-      "gapToLeader": 280
+      "points": 126,
+      "gapToLeader": 301
     },
     {
       "position": "9",
@@ -177,8 +177,8 @@
       "code": "LAW",
       "constructor": "RB F1 Team",
       "nationality": "NEW",
-      "points": 89,
-      "gapToLeader": 313
+      "points": 91,
+      "gapToLeader": 336
     },
     {
       "position": "10",
@@ -187,7 +187,7 @@
       "constructor": "Alpine F1 Team",
       "nationality": "FRE",
       "points": 52,
-      "gapToLeader": 350
+      "gapToLeader": 375
     }
   ],
   "constructors": [
@@ -195,56 +195,56 @@
       "position": "1",
       "name": "Mercedes",
       "nationality": "GER",
-      "points": 666,
+      "points": 709,
       "barPercent": 100
     },
     {
       "position": "2",
       "name": "Ferrari",
       "nationality": "ITA",
-      "points": 517,
-      "barPercent": 78
+      "points": 531,
+      "barPercent": 75
     },
     {
       "position": "3",
       "name": "Red Bull",
       "nationality": "AUS",
-      "points": 440,
-      "barPercent": 66
+      "points": 456,
+      "barPercent": 64
     },
     {
       "position": "4",
       "name": "McLaren",
       "nationality": "BRI",
-      "points": 431,
-      "barPercent": 65
+      "points": 456,
+      "barPercent": 64
     },
     {
       "position": "5",
       "name": "RB F1 Team",
       "nationality": "ITA",
-      "points": 114,
-      "barPercent": 17
+      "points": 116,
+      "barPercent": 16
     },
     {
       "position": "6",
       "name": "Alpine F1 Team",
       "nationality": "FRE",
       "points": 87,
-      "barPercent": 13
+      "barPercent": 12
     },
     {
       "position": "7",
       "name": "Haas F1 Team",
       "nationality": "AME",
       "points": 31,
-      "barPercent": 5
+      "barPercent": 4
     },
     {
       "position": "8",
       "name": "Audi",
       "nationality": "GER",
-      "points": 28,
+      "points": 29,
       "barPercent": 4
     },
     {
@@ -270,25 +270,25 @@
     }
   ],
   "podium": {
-    "headline": "Las Vegas Grand Prix \u00b7 Las Vegas Strip Street Circuit",
+    "headline": "Qatar Grand Prix \u00b7 Lusail International Circuit",
     "rows": [
       {
         "position": "P1",
-        "name": "Max Verstappen",
-        "team": "Red Bull",
-        "time": "1:27:39.624"
+        "name": "Andrea Kimi Antonelli",
+        "team": "Mercedes",
+        "time": "1:23:58.209"
       },
       {
         "position": "P2",
-        "name": "Lando Norris",
-        "team": "McLaren",
-        "time": "+0.639"
+        "name": "George Russell",
+        "team": "Mercedes",
+        "time": "+31.476"
       },
       {
         "position": "P3",
         "name": "Oscar Piastri",
         "team": "McLaren",
-        "time": "+1.529"
+        "time": "+33.017"
       }
     ]
   }
