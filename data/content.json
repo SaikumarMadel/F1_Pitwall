@@ -49,7 +49,7 @@
       "valuePrefix": "Mercedes",
       "valueEm": "",
       "valueSuffix": "",
-      "sub": "734 points"
+      "sub": "736 points"
     },
     {
       "label": "Next Race",
@@ -73,7 +73,7 @@
     {
       "sym": "CON",
       "val": "MERCEDES",
-      "pts": "734 PTS"
+      "pts": "736 PTS"
     },
     {
       "sym": "LAST WIN",
@@ -87,7 +87,7 @@
     }
   ],
   "meta": {
-    "lastUpdatedUtc": "2026-12-06T22:39:45Z",
+    "lastUpdatedUtc": "2026-12-07T04:03:08Z",
     "source": "jolpica"
   },
   "nextRace": {
@@ -123,8 +123,8 @@
       "code": "RUS",
       "constructor": "Mercedes",
       "nationality": "BRI",
-      "points": 292,
-      "gapToLeader": 150
+      "points": 294,
+      "gapToLeader": 148
     },
     {
       "position": "4",
@@ -132,8 +132,8 @@
       "code": "NOR",
       "constructor": "McLaren",
       "nationality": "BRI",
-      "points": 286,
-      "gapToLeader": 156
+      "points": 284,
+      "gapToLeader": 158
     },
     {
       "position": "5",
@@ -195,7 +195,7 @@
       "position": "1",
       "name": "Mercedes",
       "nationality": "GER",
-      "points": 734,
+      "points": 736,
       "barPercent": 100
     },
     {
@@ -207,16 +207,16 @@
     },
     {
       "position": "3",
-      "name": "McLaren",
-      "nationality": "BRI",
-      "points": 486,
+      "name": "Red Bull",
+      "nationality": "AUS",
+      "points": 485,
       "barPercent": 66
     },
     {
       "position": "4",
-      "name": "Red Bull",
-      "nationality": "AUS",
-      "points": 485,
+      "name": "McLaren",
+      "nationality": "BRI",
+      "points": 484,
       "barPercent": 66
     },
     {
